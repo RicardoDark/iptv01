@@ -93,6 +93,12 @@ http://170.83.16.50/LIFETIME/index.m3u8
 http://170.83.16.50/SONY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us@Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" group-title="💳TV paga",Studio Universal Latin America Brazil (720p)
 http://187.102.210.46/universo/index.m3u8
+
+
+
+
+#EXTINF:-1 group-title="🎬Telecine", TV Cidade Brasil
+https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=DAR&background=3f6212&color=ffffff&size=256&bold=true&rounded=true&length=3&format=png" group-title="🎬Telecine",Darkflix TV
 https://darkflix.play.cportal.com.br/live/live/1/stream.m3u8
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=CC&background=1e293b&color=ffffff&size=256&bold=true&rounded=true&length=3&format=png" group-title="🎬Telecine",CINE CATÁSTROFE
